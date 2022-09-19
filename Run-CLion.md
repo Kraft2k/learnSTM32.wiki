@@ -14,6 +14,8 @@ Compile only; do not assemble or link.
 gcc -S main.i -o main.s
 
 
+gcc main.o -o first_prog
+
 
 
 
